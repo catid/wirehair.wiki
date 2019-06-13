@@ -1,4 +1,5 @@
 Moonmath:
+* [Protograph-Based Raptor-Like LDPC Codes](https://arxiv.org/pdf/1403.2111.pdf)
 * [An Efficient Maximum Likelihood Decoding of
 LDPC Codes Over the Binary Erasure Channel
 ](https://www.eng.tau.ac.il/~burstyn/Publications/BEC_ML.pdf)
@@ -11,4 +12,4 @@ Malicious Attacks](https://pdfs.semanticscholar.org/356f/0eaa61a54eda1adc99a794b
 * [LDPC Code Design for Distributed Storage:
 Balancing Repair Bandwidth, Reliability and
 Storage Overhead
-](https://arxiv.org/pdf/1710.05615.pdf) - Compared to MDS codes, wirehair has very favorable repair bandwidth, and can be readily used in this setting with few modifications to encoder (expose requested symbols to compute parity for).
+](https://arxiv.org/pdf/1710.05615.pdf)
